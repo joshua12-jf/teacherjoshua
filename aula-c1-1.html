@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a1f44">
+    <title>Inversion In English · Teacher Joshua</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+
+.ico { display: inline-flex; width: 1.5em; height: 1.5em; vertical-align: -0.3em; margin-right: 10px; }
+.ico svg { width: 100%; height: 100%; }
+.botao .ico { width: 22px; height: 22px; vertical-align: middle; margin-right: 10px; }
+.botao .ico svg { width: 22px; height: 22px; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #0a1f44; color: #e8eef9; line-height: 1.65; }
+a { color: #7ab8ff; }
+.coluna { max-width: 480px; margin: 0 auto; padding: 0 16px 40px; }
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; font-size: 0.9em; }
+.topo a { color: #b9c8e4; text-decoration: none; }
+.logo { font-weight: 700; color: #fff; }
+.capa { height: 380px; border-radius: 22px; overflow: hidden; padding: 24px; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(to top, rgba(10,31,68,0.95) 8%, rgba(10,31,68,0.1) 70%), url('foto.jpg') center / cover no-repeat, #13305e; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+.etiqueta { align-self: flex-start; background: rgba(255,255,255,0.92); color: #0a1f44; padding: 6px 14px; border-radius: 999px; font-size: 0.85em; font-weight: 700; margin-bottom: 14px; }
+.capa h1 { color: #fff; font-size: 2em; line-height: 1.15; margin: 0; }
+.capa p { color: #dfe8f7; margin: 10px 0 0; }
+.cartao, .secao { background: #13305e; border: 1px solid #1f3f73; border-radius: 20px; padding: 20px 22px; margin-top: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.22); }
+.cartao h1 { color: #7ab8ff; font-size: 1.35em; margin: 0 0 4px; }
+.cartao h2, .secao h2 { color: #7ab8ff; font-size: 1.15em; margin: 18px 0 8px; }
+.cartao h2:first-child, .secao h2:first-child { margin-top: 4px; }
+.subtitulo { color: #b9c8e4; margin: -2px 0 12px; }
+.beneficio { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1f3f73; font-weight: 600; }
+.icone { width: 38px; height: 38px; flex-shrink: 0; border-radius: 12px; background: #1e88e5; display: flex; align-items: center; justify-content: center; font-size: 1.1em; }
+.info { display: flex; text-align: center; padding: 14px 0; margin-top: 6px; border-top: 1px solid #1f3f73; border-bottom: 1px solid #1f3f73; }
+.info span { flex: 1; color: #b9c8e4; font-size: 0.85em; }
+.info strong { display: block; color: #7ab8ff; font-size: 1.35em; }
+.botao { display: block; margin-top: 12px; background: #1e88e5; color: #fff; text-align: center; padding: 14px; border-radius: 14px; text-decoration: none; font-weight: 700; box-shadow: 0 4px 12px rgba(30,136,229,0.35); }
+.botao.secundario { background: #1b3d70; border: 1px solid #2a568f; box-shadow: none; }
+.botao-whatsapp { background: #25d366; box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
+.secao li { margin-bottom: 8px; color: #d6e0f2; }
+.professor { display: flex; gap: 16px; align-items: center; }
+.avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #1e88e5; flex-shrink: 0; }
+.bio { color: #dfe8f7; margin: 14px 0 0; line-height: 1.7; }
+.bio .nome { color: #7ab8ff; font-weight: 700; }
+.professor h3 { margin: 0; font-size: 1.1em; color: #fff; }
+.professor p { margin: 2px 0 0; color: #b9c8e4; font-size: 0.92em; }
+details { border-bottom: 1px solid #1f3f73; padding: 12px 0; }
+summary { font-weight: 700; cursor: pointer; color: #fff; }
+details p { margin: 8px 0 0; color: #cfdbef; }
+.recursos li { margin-bottom: 10px; color: #d6e0f2; }
+.lista-aulas li { margin-bottom: 10px; }
+.lista-aulas a { color: #7ab8ff; text-decoration: none; }
+.lista-aulas strong { color: #1e88e5; margin-right: 4px; }
+.rodape { text-align: center; font-size: 0.85em; color: #9fb3d1; margin: 24px 0 0; }
+.rodape a { color: #9fb3d1; }
+.redes { margin-bottom: 8px; }
+.aula { line-height: 1.7; }
+.aula h1 { color: #7ab8ff; font-size: 1.4em; margin: 0 0 6px; }
+.aula h2 { color: #7ab8ff; font-size: 1.1em; border-left: 4px solid #1e88e5; padding-left: 10px; margin: 26px 0 10px; }
+.aula .label { color: #ffc857; font-size: 0.8em; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin: 16px 0 6px; }
+.aula .sub { color: #fff; font-weight: 700; margin: 14px 0 4px; }
+.aula .vocab { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid #1f3f73; }
+.aula .vocab .en { flex: 1; color: #fff; font-weight: 600; }
+.aula .vocab .pt { flex: 1; color: #b9c8e4; text-align: right; }
+.aula .destaque { background: #0f2750; border-left: 3px solid #1e88e5; padding: 10px 12px; border-radius: 10px; margin: 10px 0; color: #dfe8f7; }
+.aula .fala { margin: 6px 0; color: #dfe8f7; }
+.aula .fala strong { color: #7ab8ff; }
+.aula p { margin: 8px 0; color: #dfe8f7; }
+.aula .item { padding: 4px 0 4px 6px; color: #dfe8f7; }
+.aula .traducao { color: #b9c8e4; font-style: italic; margin: 2px 0 8px 18px; }
+.aula ul { padding-left: 20px; color: #dfe8f7; }
+.nav { display: flex; gap: 12px; margin-top: 16px; }
+.nav a { flex: 1; text-align: center; background: #1e88e5; color: #fff; text-decoration: none; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 0.9em; }
+.nav span { flex: 1; }
+.redes { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 14px; }
+.rodape .rede { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #b9c8e4; font-size: 0.8em; }
+.rede svg { width: 46px; height: 46px; padding: 12px; box-sizing: border-box; border-radius: 50%; background: #1e88e5; color: #fff; }
+
+    </style>
+  </head>
+  <body>
+<div class="coluna">
+    <div class="topo"><a href="nivel-avancado.html">← Voltar ao nível</a><span>Avançado (C1) · Aula 1</span></div>
+    <article class="cartao aula">
+      <h1>Inversion In English</h1>
+<p>Inversão na língua inglesa</p>
+<h2>1. INTRODUCTION — INTRODUÇÃO</h2>
+<p>Inversion is a grammatical structure in which the normal order of words in a sentence changes.</p>
+<p>A inversão acontece quando colocamos o verbo auxiliar antes do sujeito, geralmente para dar ênfase, criar um estilo formal ou tornar a frase mais expressiva.</p>
+<p>Em português, também podemos utilizar estruturas semelhantes para dar destaque a uma ideia.</p>
+<div class="label">Exemplo:</div>
+<div class="label">NORMAL:</div>
+<p>I have never seen such a beautiful place.</p>
+<div class="label">INVERSION:</div>
+<p>Never have I seen such a beautiful place.</p>
+<div class="label">TRADUÇÃO:</div>
+<div class="sub">Normal:</div>
+<p>Eu nunca vi um lugar tão bonito.</p>
+<div class="sub">Com inversão:</div>
+<p>Nunca vi um lugar tão bonito.</p>
+<h2>2. THE STRUCTURE — A ESTRUTURA</h2>
+<div class="sub">A estrutura mais comum é:</div>
+<div class="label">NEGATIVE EXPRESSION + AUXILIARY VERB + SUBJECT + MAIN VERB.</div>
+<div class="sub">Ou seja:</div>
+<p>EXPRESSÃO NEGATIVA + VERBO AUXILIAR + SUJEITO + VERBO PRINCIPAL.</p>
+<div class="label">Exemplo:</div>
+<p>Rarely do I watch television.</p>
+<p>Raramente vejo televisão.</p>
+<h2>3. IMPORTANT EXPRESSIONS — EXPRESSÕES IMPORTANTES</h2>
+<div class="vocab"><span class="en">NEVER</span><span class="pt">Nunca</span></div>
+<div class="vocab"><span class="en">RARELY</span><span class="pt">Raramente</span></div>
+<div class="vocab"><span class="en">SELDOM</span><span class="pt">Poucas vezes</span></div>
+<div class="vocab"><span class="en">HARDLY EVER</span><span class="pt">Quase nunca</span></div>
+<div class="vocab"><span class="en">NOT ONLY</span><span class="pt">Não apenas</span></div>
+<div class="vocab"><span class="en">UNDER NO CIRCUMSTANCES</span><span class="pt">Em circunstância alguma</span></div>
+<div class="vocab"><span class="en">NO SOONER</span><span class="pt">Mal / Assim que</span></div>
+<div class="vocab"><span class="en">NOT UNTIL</span><span class="pt">Só depois de</span></div>
+<div class="vocab"><span class="en">LITTLE</span><span class="pt">Pouco / De forma nenhuma, dependendo do contexto.</span></div>
+<h2>4. INVERSION WITH NEVER</h2>
+<p>Utilizamos NEVER no início da frase para dar ênfase.</p>
+<div class="sub">Estrutura:</div>
+<div class="label">NEVER + HAVE/HAS + SUBJECT + PAST PARTICIPLE.</div>
+<div class="label">Exemplos:</div>
+<div class="item">1. Never have I experienced such happiness.</div>
+<p>Nunca experimentei tanta felicidade.</p>
+<div class="item">2. Never has she spoken to me like that.</div>
+<p>Ela nunca falou comigo dessa maneira.</p>
+<div class="item">3. Never have they faced such a difficult situation.</div>
+<p>Eles nunca enfrentaram uma situação tão difícil.</p>
+<h2>5. INVERSION WITH RARELY AND SELDOM</h2>
+<p>RARELY e SELDOM significam raramente.</p>
+<div class="label">Exemplos:</div>
+<div class="item">1. Rarely do we see such dedication.</div>
+<p>Raramente vemos tanta dedicação.</p>
+<div class="item">2. Seldom has he made such a mistake.</div>
+<p>Poucas vezes ele cometeu um erro desses.</p>
+<div class="item">3. Rarely does she complain about her work.</div>
+<p>Ela raramente reclama do seu trabalho.</p>
+<h2>6. INVERSION WITH NOT ONLY</h2>
+<p>NOT ONLY significa não apenas.</p>
+<p>Quando utilizamos esta expressão no início de uma frase, fazemos a inversão na primeira parte.</p>
+<div class="label">Exemplos:</div>
+<div class="item">1. Not only did he study English, but he also learned French.</div>
+<p>Ele não só estudou inglês, como também aprendeu francês.</p>
+<div class="item">2. Not only has she improved her English, but she has also improved her pronunciation.</div>
+<p>Ela não só melhorou o inglês, como também melhorou a pronúncia.</p>
+<div class="item">3. Not only is he intelligent, but he is also hardworking.</div>
+<p>Ele não só é inteligente, como também é trabalhador.</p>
+<h2>7. INVERSION WITH NO SOONER</h2>
+<p>NO SOONER significa mal uma coisa aconteceu e outra aconteceu imediatamente depois.</p>
+<div class="sub">Estrutura:</div>
+<div class="label">NO SOONER + HAD + SUBJECT + PAST PARTICIPLE + THAN.</div>
+<div class="label">Exemplo:</div>
+<p>No sooner had I arrived than it started raining.</p>
+<p>Mal cheguei, começou a chover.</p>
+<div class="sub">Outro exemplo:</div>
+<p>No sooner had she left than he called.</p>
+<p>Mal ela saiu, ele ligou.</p>
+<h2>8. INVERSION WITH NOT UNTIL</h2>
+<p>NOT UNTIL significa só depois de determinado momento.</p>
+<div class="label">Exemplos:</div>
+<div class="item">1. Not until yesterday did I understand the problem.</div>
+<p>Só ontem compreendi o problema.</p>
+<div class="item">2. Not until he explained everything did I understand.</div>
+<p>Só depois de ele explicar tudo é que compreendi.</p>
+<h2>9. INVERSION WITH UNDER NO CIRCUMSTANCES</h2>
+<p>Esta expressão significa em circunstância alguma.</p>
+<div class="label">Exemplos:</div>
+<div class="item">1. Under no circumstances should you reveal this information.</div>
+<p>Em circunstância alguma deves revelar esta informação.</p>
+<div class="item">2. Under no circumstances must we ignore the rules.</div>
+<p>Em circunstância alguma devemos ignorar as regras.</p>
+<h2>10. NORMAL SENTENCES VS. INVERSION</h2>
+<div class="label">NORMAL:</div>
+<p>I have never seen such a thing.</p>
+<div class="label">INVERSION:</div>
+<p>Never have I seen such a thing.</p>
+<div class="label">NORMAL:</div>
+<p>She rarely visits us.</p>
+<div class="label">INVERSION:</div>
+<p>Rarely does she visit us.</p>
+<div class="label">NORMAL:</div>
+<p>He had hardly arrived when the meeting started.</p>
+<div class="label">INVERSION:</div>
+<p>Hardly had he arrived when the meeting started.</p>
+<div class="label">NORMAL:</div>
+<p>I understood only after reading the explanation.</p>
+<div class="label">INVERSION:</div>
+<p>Only after reading the explanation did I understand.</p>
+<h2>11. COMMON MISTAKES — ERROS COMUNS</h2>
+<div class="label">INCORRECT:</div>
+<p>Never I have seen this.</p>
+<div class="label">CORRECT:</div>
+<p>Never have I seen this.</p>
+<div class="label">INCORRECT:</div>
+<p>Rarely she goes there.</p>
+<div class="label">CORRECT:</div>
+<p>Rarely does she go there.</p>
+<div class="label">INCORRECT:</div>
+<p>Not only he speaks English.</p>
+<div class="label">CORRECT:</div>
+<p>Not only does he speak English.</p>
+<div class="destaque">Lembra-te: quando uma expressão negativa ou restritiva inicia a frase e exige inversão, o auxiliar deve aparecer antes do sujeito.</div>
+<h2>12. ADVANCED VOCABULARY — VOCABULÁRIO AVANÇADO</h2>
+<div class="vocab"><span class="en">ACHIEVEMENT</span><span class="pt">Conquista</span></div>
+<div class="vocab"><span class="en">CHALLENGE</span><span class="pt">Desafio</span></div>
+<div class="vocab"><span class="en">DETERMINATION</span><span class="pt">Determinação</span></div>
+<div class="vocab"><span class="en">AWARENESS</span><span class="pt">Consciência</span></div>
+<div class="vocab"><span class="en">KNOWLEDGE</span><span class="pt">Conhecimento</span></div>
+<div class="vocab"><span class="en">OPPORTUNITY</span><span class="pt">Oportunidade</span></div>
+<div class="vocab"><span class="en">SIGNIFICANT</span><span class="pt">Significativo</span></div>
+<div class="vocab"><span class="en">EXCEPTIONAL</span><span class="pt">Excecional</span></div>
+<div class="vocab"><span class="en">NEVERTHELESS</span><span class="pt">Apesar disso</span></div>
+<div class="vocab"><span class="en">FURTHERMORE</span><span class="pt">Além disso</span></div>
+<div class="vocab"><span class="en">CONSEQUENTLY</span><span class="pt">Consequentemente</span></div>
+<div class="vocab"><span class="en">THEREFORE</span><span class="pt">Portanto</span></div>
+<h2>13. CONVERSATION PRACTICE — PRÁTICA DE CONVERSAÇÃO</h2>
+<div class="fala"><strong>ANNA:</strong> Have you ever experienced a difficult challenge?</div>
+<div class="fala"><strong>JOHN:</strong> Never have I faced such a difficult challenge before.</div>
+<div class="fala"><strong>ANNA:</strong> Did you manage to overcome it?</div>
+<div class="fala"><strong>JOHN:</strong> Yes. Not only did I overcome it, but I also learned an important lesson.</div>
+<div class="fala"><strong>ANNA:</strong> That's impressive!</div>
+<div class="label">TRADUÇÃO:</div>
+<div class="fala"><strong>ANNA:</strong> Já enfrentaste algum desafio difícil?</div>
+<div class="fala"><strong>JOHN:</strong> Nunca antes enfrentei um desafio tão difícil.</div>
+<div class="fala"><strong>ANNA:</strong> Conseguiste superá-lo?</div>
+<div class="fala"><strong>JOHN:</strong> Sim. Não só o superei, como também aprendi uma lição importante.</div>
+<div class="fala"><strong>ANNA:</strong> Isso é impressionante!</div>
+<h2>14. EXERCISES — EXERCÍCIOS</h2>
+<h2>EXERCISE A — REWRITE THE SENTENCES USING INVERSION.</h2>
+<div class="item">1. I have never seen such a beautiful place.</div>
+<div class="item">2. She rarely makes mistakes.</div>
+<div class="item">3. He had hardly arrived when the phone rang.</div>
+<div class="item">4. We understood only after the explanation.</div>
+<div class="item">5. They have never experienced such difficulties.</div>
+<h2>EXERCISE B — COMPLETE THE SENTENCES.</h2>
+<div class="item">1. Never _____ I seen such a thing.</div>
+<div class="item">2. Rarely _____ she visit her grandparents.</div>
+<div class="item">3. Not only _____ he study English, but he also studies French.</div>
+<div class="item">4. No sooner had I arrived _____ it started raining.</div>
+<div class="item">5. Under no circumstances _____ you reveal the password.</div>
+<h2>EXERCISE C — TRANSLATE INTO ENGLISH.</h2>
+<div class="item">1. Nunca vi uma situação dessas.</div>
+<div class="item">2. Ela raramente chega atrasada.</div>
+<div class="item">3. Só depois compreendi o problema.</div>
+<div class="item">4. Ele não só fala inglês, como também fala francês.</div>
+<div class="item">5. Em circunstância alguma devemos desistir.</div>
+<h2>15. ANSWER KEY — RESPOSTAS</h2>
+<h2>EXERCISE A:</h2>
+<div class="item">1. Never have I seen such a beautiful place.</div>
+<div class="item">2. Rarely does she make mistakes.</div>
+<div class="item">3. Hardly had he arrived when the phone rang.</div>
+<div class="item">4. Only after the explanation did we understand.</div>
+<div class="item">5. Never have they experienced such difficulties.</div>
+<h2>EXERCISE B:</h2>
+<div class="item">1. Have</div>
+<div class="item">2. Does</div>
+<div class="item">3. Does</div>
+<div class="item">4. Than</div>
+<div class="item">5. Should</div>
+<h2>EXERCISE C:</h2>
+<div class="item">1. Never have I seen such a situation.</div>
+<div class="item">2. Rarely does she arrive late.</div>
+<div class="item">3. Only afterwards did I understand the problem.</div>
+<div class="item">4. Not only does he speak English, but he also speaks French.</div>
+<div class="item">5. Under no circumstances should we give up.</div>
+<h2>16. LESSON SUMMARY — RESUMO</h2>
+<div class="destaque">Nesta aula aprendeste:</div>
+<ul><li>O significado de Inversion.</li><li>Como utilizar NEVER.</li><li>Como utilizar RARELY e SELDOM.</li><li>Como construir frases com NOT ONLY.</li><li>Como utilizar NO SOONER.</li><li>Como utilizar NOT UNTIL.</li><li>Como construir frases formais com UNDER NO CIRCUMSTANCES.</li></ul>
+<div class="destaque">REGRA PRINCIPAL:</div>
+<p>Quando utilizamos determinadas expressões negativas ou restritivas no início da frase, precisamos de inverter a ordem normal do sujeito e do auxiliar.</p>
+    </article>
+    <nav class="nav"><span></span><span></span></nav>
+    <div class="rodape"><a href="index.html">Início</a> · <a href="aulas.html">Todas as aulas</a></div>
+  </div>
+  </body>
+</html>

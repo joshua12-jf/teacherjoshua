@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a1f44">
+    <title>Nuances And Connotations · Teacher Joshua</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+
+.ico { display: inline-flex; width: 1.5em; height: 1.5em; vertical-align: -0.3em; margin-right: 10px; }
+.ico svg { width: 100%; height: 100%; }
+.botao .ico { width: 22px; height: 22px; vertical-align: middle; margin-right: 10px; }
+.botao .ico svg { width: 22px; height: 22px; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #0a1f44; color: #e8eef9; line-height: 1.65; }
+a { color: #7ab8ff; }
+.coluna { max-width: 480px; margin: 0 auto; padding: 0 16px 40px; }
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; font-size: 0.9em; }
+.topo a { color: #b9c8e4; text-decoration: none; }
+.logo { font-weight: 700; color: #fff; }
+.capa { height: 380px; border-radius: 22px; overflow: hidden; padding: 24px; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(to top, rgba(10,31,68,0.95) 8%, rgba(10,31,68,0.1) 70%), url('foto.jpg') center / cover no-repeat, #13305e; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+.etiqueta { align-self: flex-start; background: rgba(255,255,255,0.92); color: #0a1f44; padding: 6px 14px; border-radius: 999px; font-size: 0.85em; font-weight: 700; margin-bottom: 14px; }
+.capa h1 { color: #fff; font-size: 2em; line-height: 1.15; margin: 0; }
+.capa p { color: #dfe8f7; margin: 10px 0 0; }
+.cartao, .secao { background: #13305e; border: 1px solid #1f3f73; border-radius: 20px; padding: 20px 22px; margin-top: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.22); }
+.cartao h1 { color: #7ab8ff; font-size: 1.35em; margin: 0 0 4px; }
+.cartao h2, .secao h2 { color: #7ab8ff; font-size: 1.15em; margin: 18px 0 8px; }
+.cartao h2:first-child, .secao h2:first-child { margin-top: 4px; }
+.subtitulo { color: #b9c8e4; margin: -2px 0 12px; }
+.beneficio { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1f3f73; font-weight: 600; }
+.icone { width: 38px; height: 38px; flex-shrink: 0; border-radius: 12px; background: #1e88e5; display: flex; align-items: center; justify-content: center; font-size: 1.1em; }
+.info { display: flex; text-align: center; padding: 14px 0; margin-top: 6px; border-top: 1px solid #1f3f73; border-bottom: 1px solid #1f3f73; }
+.info span { flex: 1; color: #b9c8e4; font-size: 0.85em; }
+.info strong { display: block; color: #7ab8ff; font-size: 1.35em; }
+.botao { display: block; margin-top: 12px; background: #1e88e5; color: #fff; text-align: center; padding: 14px; border-radius: 14px; text-decoration: none; font-weight: 700; box-shadow: 0 4px 12px rgba(30,136,229,0.35); }
+.botao.secundario { background: #1b3d70; border: 1px solid #2a568f; box-shadow: none; }
+.botao-whatsapp { background: #25d366; box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
+.secao li { margin-bottom: 8px; color: #d6e0f2; }
+.professor { display: flex; gap: 16px; align-items: center; }
+.avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #1e88e5; flex-shrink: 0; }
+.bio { color: #dfe8f7; margin: 14px 0 0; line-height: 1.7; }
+.bio .nome { color: #7ab8ff; font-weight: 700; }
+.professor h3 { margin: 0; font-size: 1.1em; color: #fff; }
+.professor p { margin: 2px 0 0; color: #b9c8e4; font-size: 0.92em; }
+details { border-bottom: 1px solid #1f3f73; padding: 12px 0; }
+summary { font-weight: 700; cursor: pointer; color: #fff; }
+details p { margin: 8px 0 0; color: #cfdbef; }
+.recursos li { margin-bottom: 10px; color: #d6e0f2; }
+.lista-aulas li { margin-bottom: 10px; }
+.lista-aulas a { color: #7ab8ff; text-decoration: none; }
+.lista-aulas strong { color: #1e88e5; margin-right: 4px; }
+.rodape { text-align: center; font-size: 0.85em; color: #9fb3d1; margin: 24px 0 0; }
+.rodape a { color: #9fb3d1; }
+.redes { margin-bottom: 8px; }
+.aula { line-height: 1.7; }
+.aula h1 { color: #7ab8ff; font-size: 1.4em; margin: 0 0 6px; }
+.aula h2 { color: #7ab8ff; font-size: 1.1em; border-left: 4px solid #1e88e5; padding-left: 10px; margin: 26px 0 10px; }
+.aula .label { color: #ffc857; font-size: 0.8em; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin: 16px 0 6px; }
+.aula .sub { color: #fff; font-weight: 700; margin: 14px 0 4px; }
+.aula .vocab { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid #1f3f73; }
+.aula .vocab .en { flex: 1; color: #fff; font-weight: 600; }
+.aula .vocab .pt { flex: 1; color: #b9c8e4; text-align: right; }
+.aula .destaque { background: #0f2750; border-left: 3px solid #1e88e5; padding: 10px 12px; border-radius: 10px; margin: 10px 0; color: #dfe8f7; }
+.aula .fala { margin: 6px 0; color: #dfe8f7; }
+.aula .fala strong { color: #7ab8ff; }
+.aula p { margin: 8px 0; color: #dfe8f7; }
+.aula .item { padding: 4px 0 4px 6px; color: #dfe8f7; }
+.aula .traducao { color: #b9c8e4; font-style: italic; margin: 2px 0 8px 18px; }
+.aula ul { padding-left: 20px; color: #dfe8f7; }
+.nav { display: flex; gap: 12px; margin-top: 16px; }
+.nav a { flex: 1; text-align: center; background: #1e88e5; color: #fff; text-decoration: none; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 0.9em; }
+.nav span { flex: 1; }
+.redes { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 14px; }
+.rodape .rede { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #b9c8e4; font-size: 0.8em; }
+.rede svg { width: 46px; height: 46px; padding: 12px; box-sizing: border-box; border-radius: 50%; background: #1e88e5; color: #fff; }
+
+    </style>
+  </head>
+  <body>
+<div class="coluna">
+    <div class="topo"><a href="nivel-proficiente.html">← Voltar ao nível</a><span>Proficiente (C2) · Aula 1</span></div>
+    <article class="cartao aula">
+      <h1>Nuances And Connotations</h1>
+<p>Nuances e significados implícitos</p>
+<h2>1. INTRODUCTION — INTRODUÇÃO</h2>
+<p>At the C2 level, knowing English grammar and vocabulary is not enough.</p>
+<p>You must understand the subtle differences between words, expressions, meanings and contexts.</p>
+<p>No nível C2, não basta conhecer a tradução de uma palavra. É necessário compreender a intenção, o tom, o contexto e o significado implícito.</p>
+<div class="label">Example:</div>
+<div class="vocab"><span class="en">CHILDISH</span><span class="pt">Infantil, imaturo.</span></div>
+<div class="vocab"><span class="en">CHILDLIKE</span><span class="pt">Inocente, com características positivas de criança.</span></div>
+<p>As duas palavras estão relacionadas com crianças, mas têm significados diferentes.</p>
+<h2>2. WHAT ARE NUANCES?</h2>
+<p>Nuances are small differences in meaning, emotion or intention between words and expressions.</p>
+<p>Nuances são pequenas diferenças de significado, emoção ou intenção entre palavras e expressões.</p>
+<div class="label">Examples:</div>
+<div class="item">1. Thin = Magro / fino.</div>
+<div class="item">2. Slim = Elegante / esbelto.</div>
+<div class="item">3. Skinny = Muito magro.</div>
+<p>Embora sejam semelhantes, não são totalmente intercambiáveis.</p>
+<h2>3. WHAT ARE CONNOTATIONS?</h2>
+<p>Connotation is the emotional or cultural meaning associated with a word.</p>
+<p>Conotação é o significado emocional ou cultural associado a uma palavra.</p>
+<div class="label">Examples:</div>
+<div class="vocab"><span class="en">CONFIDENT</span><span class="pt">Confiante.</span></div>
+<div class="vocab"><span class="en">ARROGANT</span><span class="pt">Arrogante.</span></div>
+<div class="vocab"><span class="en">ASSERTIVE</span><span class="pt">Assertivo.</span></div>
+<p>Estas palavras podem descrever pessoas com comportamentos semelhantes em determinadas situações, mas transmitem avaliações diferentes.</p>
+<h2>4. WORDS WITH SIMILAR MEANINGS</h2>
+<h2>A. SMART, INTELLIGENT AND CLEVER</h2>
+<div class="vocab"><span class="en">SMART</span><span class="pt">Inteligente / esperto.</span></div>
+<div class="vocab"><span class="en">INTELLIGENT</span><span class="pt">Inteligente, com elevada capacidade intelectual.</span></div>
+<div class="vocab"><span class="en">CLEVER</span><span class="pt">Esperto, engenhoso, capaz de encontrar soluções.</span></div>
+<div class="label">Examples:</div>
+<p>She is very intelligent.</p>
+<p>Ela é muito inteligente.</p>
+<p>That was a clever solution.</p>
+<p>Essa foi uma solução engenhosa.</p>
+<p>He is a smart student.</p>
+<p>Ele é um aluno inteligente.</p>
+<h2>B. SAY, TELL, SPEAK AND TALK</h2>
+<div class="vocab"><span class="en">SAY</span><span class="pt">Dizer.</span></div>
+<div class="vocab"><span class="en">TELL</span><span class="pt">Contar / dizer a alguém.</span></div>
+<div class="vocab"><span class="en">SPEAK</span><span class="pt">Falar.</span></div>
+<div class="vocab"><span class="en">TALK</span><span class="pt">Conversar.</span></div>
+<div class="label">Examples:</div>
+<p>She said something important.</p>
+<p>Ela disse algo importante.</p>
+<p>He told me the truth.</p>
+<p>Ele contou-me a verdade.</p>
+<p>I speak English.</p>
+<p>Eu falo inglês.</p>
+<p>We talked for hours.</p>
+<p>Conversámos durante horas.</p>
+<h2>C. LOOK, SEE AND WATCH</h2>
+<div class="vocab"><span class="en">LOOK</span><span class="pt">Olhar.</span></div>
+<div class="vocab"><span class="en">SEE</span><span class="pt">Ver.</span></div>
+<div class="vocab"><span class="en">WATCH</span><span class="pt">Observar / assistir.</span></div>
+<div class="label">Examples:</div>
+<p>Look at the sky.</p>
+<p>Olha para o céu.</p>
+<p>I can see the mountains.</p>
+<p>Consigo ver as montanhas.</p>
+<p>We watched a movie.</p>
+<p>Assistimos a um filme.</p>
+<h2>5. FORMAL AND INFORMAL EXPRESSIONS</h2>
+<p>No nível C2, é importante adaptar a linguagem à situação.</p>
+<div class="label">INFORMAL:</div>
+<p>I think this is a bad idea.</p>
+<div class="label">FORMAL:</div>
+<p>I believe this proposal may be inappropriate.</p>
+<div class="label">TRADUÇÃO:</div>
+<p>Acredito que esta proposta pode ser inadequada.</p>
+<div class="label">INFORMAL:</div>
+<p>I don't agree with you.</p>
+<div class="label">FORMAL:</div>
+<p>I respectfully disagree with your perspective.</p>
+<div class="label">TRADUÇÃO:</div>
+<p>Respeitosamente, discordo da tua perspetiva.</p>
+<div class="label">INFORMAL:</div>
+<p>Tell me what happened.</p>
+<div class="label">FORMAL:</div>
+<p>Could you explain what took place?</p>
+<div class="label">TRADUÇÃO:</div>
+<p>Poderia explicar o que aconteceu?</p>
+<h2>6. ADVANCED EXPRESSIONS</h2>
+<div class="vocab"><span class="en">TO SOME EXTENT</span><span class="pt">Até certo ponto.</span></div>
+<div class="vocab"><span class="en">BY AND LARGE</span><span class="pt">De modo geral.</span></div>
+<div class="vocab"><span class="en">NEVERTHELESS</span><span class="pt">Apesar disso.</span></div>
+<div class="vocab"><span class="en">IN LIGHT OF</span><span class="pt">Tendo em conta.</span></div>
+<div class="vocab"><span class="en">WITH REGARD TO</span><span class="pt">No que diz respeito a.</span></div>
+<div class="vocab"><span class="en">BE THAT AS IT MAY</span><span class="pt">Seja como for.</span></div>
+<div class="vocab"><span class="en">IN THE LONG RUN</span><span class="pt">A longo prazo.</span></div>
+<div class="vocab"><span class="en">ON THE WHOLE</span><span class="pt">No geral.</span></div>
+<div class="label">Examples:</div>
+<p>By and large, the project was successful.</p>
+<p>De modo geral, o projeto foi bem-sucedido.</p>
+<p>In light of recent events, we should reconsider our decision.</p>
+<p>Tendo em conta os acontecimentos recentes, devemos reconsiderar a nossa decisão.</p>
+<p>Nevertheless, we decided to continue.</p>
+<p>Apesar disso, decidimos continuar.</p>
+<h2>7. FIGURATIVE LANGUAGE — LINGUAGEM FIGURADA</h2>
+<p>A linguagem figurada transmite ideias de maneira expressiva.</p>
+<div class="vocab"><span class="en">METAPHOR</span><span class="pt">Metáfora.</span></div>
+<div class="label">Example:</div>
+<p>Time is money.</p>
+<p>O tempo é dinheiro.</p>
+<div class="vocab"><span class="en">IDIOM</span><span class="pt">Expressão idiomática.</span></div>
+<div class="label">Example:</div>
+<p>Break the ice.</p>
+<p>Quebrar o gelo / iniciar uma conversa.</p>
+<div class="vocab"><span class="en">HYPERBOLE</span><span class="pt">Hipérbole.</span></div>
+<div class="label">Example:</div>
+<p>I've told you a million times.</p>
+<p>Já te disse isso um milhão de vezes.</p>
+<div class="vocab"><span class="en">IRONY</span><span class="pt">Ironia.</span></div>
+<div class="label">Example:</div>
+<p>What wonderful weather! (said during a storm).</p>
+<p>Que tempo maravilhoso! (dito durante uma tempestade).</p>
+<h2>8. ADVANCED VOCABULARY</h2>
+<div class="vocab"><span class="en">AMBIGUOUS</span><span class="pt">Ambíguo.</span></div>
+<div class="vocab"><span class="en">COMPELLING</span><span class="pt">Convincente / cativante.</span></div>
+<div class="vocab"><span class="en">PROFOUND</span><span class="pt">Profundo.</span></div>
+<div class="vocab"><span class="en">SUBTLE</span><span class="pt">Subtil.</span></div>
+<div class="vocab"><span class="en">INTRICATE</span><span class="pt">Complexo / minucioso.</span></div>
+<div class="vocab"><span class="en">REMARKABLE</span><span class="pt">Extraordinário.</span></div>
+<div class="vocab"><span class="en">INEVITABLE</span><span class="pt">Inevitável.</span></div>
+<div class="vocab"><span class="en">PLAUSIBLE</span><span class="pt">Plausível.</span></div>
+<div class="vocab"><span class="en">CONTRADICTORY</span><span class="pt">Contraditório.</span></div>
+<div class="vocab"><span class="en">COMPREHENSIVE</span><span class="pt">Abrangente.</span></div>
+<h2>9. ADVANCED CONVERSATION</h2>
+<div class="fala"><strong>JAMES:</strong> Do you believe that intelligence is more important than experience?</div>
+<div class="fala"><strong>MICHAEL:</strong> To some extent, yes. Nevertheless, I believe experience plays an equally significant role.</div>
+<div class="fala"><strong>JAMES:</strong> That's an interesting perspective.</div>
+<div class="fala"><strong>MICHAEL:</strong> Indeed. In the long run, practical experience can be just as valuable as theoretical knowledge.</div>
+<div class="label">TRADUÇÃO:</div>
+<div class="fala"><strong>JAMES:</strong> Acreditas que a inteligência é mais importante do que a experiência?</div>
+<div class="fala"><strong>MICHAEL:</strong> Até certo ponto, sim. Apesar disso, acredito que a experiência desempenha um papel igualmente importante.</div>
+<div class="fala"><strong>JAMES:</strong> Essa é uma perspetiva interessante.</div>
+<div class="fala"><strong>MICHAEL:</strong> De facto. A longo prazo, a experiência prática pode ser tão valiosa quanto o conhecimento teórico.</div>
+<h2>10. EXERCISES</h2>
+<h2>EXERCISE A — CHOOSE THE CORRECT WORD.</h2>
+<div class="item">1. She is very (intelligent / childish).</div>
+<div class="item">2. That was a (clever / arrogant) solution.</div>
+<div class="item">3. He is extremely (confident / contradictory) about his abilities.</div>
+<div class="item">4. The explanation was (ambiguous / slim).</div>
+<div class="item">5. This is a (profound / skinny) question.</div>
+<h2>EXERCISE B — TRANSLATE INTO ENGLISH.</h2>
+<div class="item">1. Até certo ponto, concordo contigo.</div>
+<div class="item">2. Apesar disso, continuámos.</div>
+<div class="item">3. De modo geral, o projeto foi um sucesso.</div>
+<div class="item">4. Devemos reconsiderar a nossa decisão.</div>
+<div class="item">5. A experiência prática é muito valiosa.</div>
+<h2>EXERCISE C — EXPLAIN THE DIFFERENCE.</h2>
+<div class="item">1. Childish vs. Childlike.</div>
+<div class="item">2. Smart vs. Clever.</div>
+<div class="item">3. Say vs. Tell.</div>
+<div class="item">4. Look vs. See.</div>
+<div class="item">5. Confident vs. Arrogant.</div>
+<h2>11. ANSWER KEY</h2>
+<h2>EXERCISE A:</h2>
+<div class="item">1. Intelligent.</div>
+<div class="item">2. Clever.</div>
+<div class="item">3. Confident.</div>
+<div class="item">4. Ambiguous.</div>
+<div class="item">5. Profound.</div>
+<h2>EXERCISE B:</h2>
+<div class="item">1. To some extent, I agree with you.</div>
+<div class="item">2. Nevertheless, we continued.</div>
+<div class="item">3. By and large, the project was a success.</div>
+<div class="item">4. We should reconsider our decision.</div>
+<div class="item">5. Practical experience is very valuable.</div>
+<h2>EXERCISE C:</h2>
+<div class="item">1. Childish normalmente tem uma conotação negativa; childlike pode ter uma conotação positiva.</div>
+<div class="item">2. Smart significa inteligente; clever destaca a capacidade de encontrar soluções.</div>
+<div class="item">3. Say significa dizer algo; tell significa contar ou informar alguém.</div>
+<div class="item">4. Look significa direcionar o olhar; see significa perceber visualmente.</div>
+<div class="item">5. Confident significa ter confiança; arrogant significa demonstrar superioridade excessiva.</div>
+<h2>12. FINAL SUMMARY</h2>
+<div class="destaque">Nesta aula aprendeste:</div>
+<ul><li>O que são nuances.</li><li>O que são conotações.</li><li>Diferenças entre palavras semelhantes.</li><li>Linguagem formal e informal.</li><li>Expressões idiomáticas.</li><li>Linguagem figurada.</li><li>Vocabulário avançado.</li><li>Conversação de nível C2.</li></ul>
+<div class="destaque">REGRA PRINCIPAL:</div>
+<p>At C2, understanding English means understanding not only what people say, but also what they mean.</p>
+<p>No nível C2, compreender inglês significa entender não apenas aquilo que as pessoas dizem, mas também aquilo que querem transmitir.</p>
+    </article>
+    <nav class="nav"><span></span><span></span></nav>
+    <div class="rodape"><a href="index.html">Início</a> · <a href="aulas.html">Todas as aulas</a></div>
+  </div>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a1f44">
+    <title>Futuro (Will E Going To) · Teacher Joshua</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+
+.ico { display: inline-flex; width: 1.5em; height: 1.5em; vertical-align: -0.3em; margin-right: 10px; }
+.ico svg { width: 100%; height: 100%; }
+.botao .ico { width: 22px; height: 22px; vertical-align: middle; margin-right: 10px; }
+.botao .ico svg { width: 22px; height: 22px; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #0a1f44; color: #e8eef9; line-height: 1.65; }
+a { color: #7ab8ff; }
+.coluna { max-width: 480px; margin: 0 auto; padding: 0 16px 40px; }
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; font-size: 0.9em; }
+.topo a { color: #b9c8e4; text-decoration: none; }
+.logo { font-weight: 700; color: #fff; }
+.capa { height: 380px; border-radius: 22px; overflow: hidden; padding: 24px; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(to top, rgba(10,31,68,0.95) 8%, rgba(10,31,68,0.1) 70%), url('foto.jpg') center / cover no-repeat, #13305e; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+.etiqueta { align-self: flex-start; background: rgba(255,255,255,0.92); color: #0a1f44; padding: 6px 14px; border-radius: 999px; font-size: 0.85em; font-weight: 700; margin-bottom: 14px; }
+.capa h1 { color: #fff; font-size: 2em; line-height: 1.15; margin: 0; }
+.capa p { color: #dfe8f7; margin: 10px 0 0; }
+.cartao, .secao { background: #13305e; border: 1px solid #1f3f73; border-radius: 20px; padding: 20px 22px; margin-top: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.22); }
+.cartao h1 { color: #7ab8ff; font-size: 1.35em; margin: 0 0 4px; }
+.cartao h2, .secao h2 { color: #7ab8ff; font-size: 1.15em; margin: 18px 0 8px; }
+.cartao h2:first-child, .secao h2:first-child { margin-top: 4px; }
+.subtitulo { color: #b9c8e4; margin: -2px 0 12px; }
+.beneficio { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1f3f73; font-weight: 600; }
+.icone { width: 38px; height: 38px; flex-shrink: 0; border-radius: 12px; background: #1e88e5; display: flex; align-items: center; justify-content: center; font-size: 1.1em; }
+.info { display: flex; text-align: center; padding: 14px 0; margin-top: 6px; border-top: 1px solid #1f3f73; border-bottom: 1px solid #1f3f73; }
+.info span { flex: 1; color: #b9c8e4; font-size: 0.85em; }
+.info strong { display: block; color: #7ab8ff; font-size: 1.35em; }
+.botao { display: block; margin-top: 12px; background: #1e88e5; color: #fff; text-align: center; padding: 14px; border-radius: 14px; text-decoration: none; font-weight: 700; box-shadow: 0 4px 12px rgba(30,136,229,0.35); }
+.botao.secundario { background: #1b3d70; border: 1px solid #2a568f; box-shadow: none; }
+.botao-whatsapp { background: #25d366; box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
+.secao li { margin-bottom: 8px; color: #d6e0f2; }
+.professor { display: flex; gap: 16px; align-items: center; }
+.avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #1e88e5; flex-shrink: 0; }
+.bio { color: #dfe8f7; margin: 14px 0 0; line-height: 1.7; }
+.bio .nome { color: #7ab8ff; font-weight: 700; }
+.professor h3 { margin: 0; font-size: 1.1em; color: #fff; }
+.professor p { margin: 2px 0 0; color: #b9c8e4; font-size: 0.92em; }
+details { border-bottom: 1px solid #1f3f73; padding: 12px 0; }
+summary { font-weight: 700; cursor: pointer; color: #fff; }
+details p { margin: 8px 0 0; color: #cfdbef; }
+.recursos li { margin-bottom: 10px; color: #d6e0f2; }
+.lista-aulas li { margin-bottom: 10px; }
+.lista-aulas a { color: #7ab8ff; text-decoration: none; }
+.lista-aulas strong { color: #1e88e5; margin-right: 4px; }
+.rodape { text-align: center; font-size: 0.85em; color: #9fb3d1; margin: 24px 0 0; }
+.rodape a { color: #9fb3d1; }
+.redes { margin-bottom: 8px; }
+.aula { line-height: 1.7; }
+.aula h1 { color: #7ab8ff; font-size: 1.4em; margin: 0 0 6px; }
+.aula h2 { color: #7ab8ff; font-size: 1.1em; border-left: 4px solid #1e88e5; padding-left: 10px; margin: 26px 0 10px; }
+.aula .label { color: #ffc857; font-size: 0.8em; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin: 16px 0 6px; }
+.aula .sub { color: #fff; font-weight: 700; margin: 14px 0 4px; }
+.aula .vocab { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid #1f3f73; }
+.aula .vocab .en { flex: 1; color: #fff; font-weight: 600; }
+.aula .vocab .pt { flex: 1; color: #b9c8e4; text-align: right; }
+.aula .destaque { background: #0f2750; border-left: 3px solid #1e88e5; padding: 10px 12px; border-radius: 10px; margin: 10px 0; color: #dfe8f7; }
+.aula .fala { margin: 6px 0; color: #dfe8f7; }
+.aula .fala strong { color: #7ab8ff; }
+.aula p { margin: 8px 0; color: #dfe8f7; }
+.aula .item { padding: 4px 0 4px 6px; color: #dfe8f7; }
+.aula .traducao { color: #b9c8e4; font-style: italic; margin: 2px 0 8px 18px; }
+.aula ul { padding-left: 20px; color: #dfe8f7; }
+.nav { display: flex; gap: 12px; margin-top: 16px; }
+.nav a { flex: 1; text-align: center; background: #1e88e5; color: #fff; text-decoration: none; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 0.9em; }
+.nav span { flex: 1; }
+.redes { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 14px; }
+.rodape .rede { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #b9c8e4; font-size: 0.8em; }
+.rede svg { width: 46px; height: 46px; padding: 12px; box-sizing: border-box; border-radius: 50%; background: #1e88e5; color: #fff; }
+
+    </style>
+  </head>
+  <body>
+<div class="coluna">
+    <div class="topo"><a href="nivel-iniciante.html">← Voltar ao nível</a><span>Iniciante (A1 e A2) · Aula 18</span></div>
+    <article class="cartao aula">
+      <h1>Futuro (Will E Going To)</h1>
+<div class="label">WILL:</div>
+<p>Utilizado frequentemente para decisões espontâneas, promessas e previsões.</p>
+<div class="vocab"><span class="en">I will study.</span><span class="pt">Vou estudar.</span></div>
+<div class="vocab"><span class="en">She will travel.</span><span class="pt">Ela viajará.</span></div>
+<div class="vocab"><span class="en">They will come.</span><span class="pt">Eles virão.</span></div>
+<div class="sub">Contração:</div>
+<div class="vocab"><span class="en">I will</span><span class="pt">I'll.</span></div>
+<div class="vocab"><span class="en">You will</span><span class="pt">You'll.</span></div>
+<div class="vocab"><span class="en">He will</span><span class="pt">He'll.</span></div>
+<div class="vocab"><span class="en">She will</span><span class="pt">She'll.</span></div>
+<div class="vocab"><span class="en">We will</span><span class="pt">We'll.</span></div>
+<div class="vocab"><span class="en">They will</span><span class="pt">They'll.</span></div>
+<div class="label">GOING TO:</div>
+<p>Utilizado frequentemente para planos e intenções.</p>
+<div class="vocab"><span class="en">I am going to study.</span><span class="pt">Vou estudar.</span></div>
+<div class="vocab"><span class="en">She is going to travel.</span><span class="pt">Ela vai viajar.</span></div>
+<div class="vocab"><span class="en">We are going to work.</span><span class="pt">Vamos trabalhar.</span></div>
+    </article>
+    <nav class="nav"><a href="aula-17.html">← Aula 17</a><a href="aula-19.html">Aula 19 →</a></nav>
+    <div class="rodape"><a href="index.html">Início</a> · <a href="aulas.html">Todas as aulas</a></div>
+  </div>
+  </body>
+</html>

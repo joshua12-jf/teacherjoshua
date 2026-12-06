@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a1f44">
+    <title>Present Perfect (Presente Perfeito) · Teacher Joshua</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+
+.ico { display: inline-flex; width: 1.5em; height: 1.5em; vertical-align: -0.3em; margin-right: 10px; }
+.ico svg { width: 100%; height: 100%; }
+.botao .ico { width: 22px; height: 22px; vertical-align: middle; margin-right: 10px; }
+.botao .ico svg { width: 22px; height: 22px; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #0a1f44; color: #e8eef9; line-height: 1.65; }
+a { color: #7ab8ff; }
+.coluna { max-width: 480px; margin: 0 auto; padding: 0 16px 40px; }
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; font-size: 0.9em; }
+.topo a { color: #b9c8e4; text-decoration: none; }
+.logo { font-weight: 700; color: #fff; }
+.capa { height: 380px; border-radius: 22px; overflow: hidden; padding: 24px; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(to top, rgba(10,31,68,0.95) 8%, rgba(10,31,68,0.1) 70%), url('foto.jpg') center / cover no-repeat, #13305e; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+.etiqueta { align-self: flex-start; background: rgba(255,255,255,0.92); color: #0a1f44; padding: 6px 14px; border-radius: 999px; font-size: 0.85em; font-weight: 700; margin-bottom: 14px; }
+.capa h1 { color: #fff; font-size: 2em; line-height: 1.15; margin: 0; }
+.capa p { color: #dfe8f7; margin: 10px 0 0; }
+.cartao, .secao { background: #13305e; border: 1px solid #1f3f73; border-radius: 20px; padding: 20px 22px; margin-top: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.22); }
+.cartao h1 { color: #7ab8ff; font-size: 1.35em; margin: 0 0 4px; }
+.cartao h2, .secao h2 { color: #7ab8ff; font-size: 1.15em; margin: 18px 0 8px; }
+.cartao h2:first-child, .secao h2:first-child { margin-top: 4px; }
+.subtitulo { color: #b9c8e4; margin: -2px 0 12px; }
+.beneficio { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1f3f73; font-weight: 600; }
+.icone { width: 38px; height: 38px; flex-shrink: 0; border-radius: 12px; background: #1e88e5; display: flex; align-items: center; justify-content: center; font-size: 1.1em; }
+.info { display: flex; text-align: center; padding: 14px 0; margin-top: 6px; border-top: 1px solid #1f3f73; border-bottom: 1px solid #1f3f73; }
+.info span { flex: 1; color: #b9c8e4; font-size: 0.85em; }
+.info strong { display: block; color: #7ab8ff; font-size: 1.35em; }
+.botao { display: block; margin-top: 12px; background: #1e88e5; color: #fff; text-align: center; padding: 14px; border-radius: 14px; text-decoration: none; font-weight: 700; box-shadow: 0 4px 12px rgba(30,136,229,0.35); }
+.botao.secundario { background: #1b3d70; border: 1px solid #2a568f; box-shadow: none; }
+.botao-whatsapp { background: #25d366; box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
+.secao li { margin-bottom: 8px; color: #d6e0f2; }
+.professor { display: flex; gap: 16px; align-items: center; }
+.avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #1e88e5; flex-shrink: 0; }
+.bio { color: #dfe8f7; margin: 14px 0 0; line-height: 1.7; }
+.bio .nome { color: #7ab8ff; font-weight: 700; }
+.professor h3 { margin: 0; font-size: 1.1em; color: #fff; }
+.professor p { margin: 2px 0 0; color: #b9c8e4; font-size: 0.92em; }
+details { border-bottom: 1px solid #1f3f73; padding: 12px 0; }
+summary { font-weight: 700; cursor: pointer; color: #fff; }
+details p { margin: 8px 0 0; color: #cfdbef; }
+.recursos li { margin-bottom: 10px; color: #d6e0f2; }
+.lista-aulas li { margin-bottom: 10px; }
+.lista-aulas a { color: #7ab8ff; text-decoration: none; }
+.lista-aulas strong { color: #1e88e5; margin-right: 4px; }
+.rodape { text-align: center; font-size: 0.85em; color: #9fb3d1; margin: 24px 0 0; }
+.rodape a { color: #9fb3d1; }
+.redes { margin-bottom: 8px; }
+.aula { line-height: 1.7; }
+.aula h1 { color: #7ab8ff; font-size: 1.4em; margin: 0 0 6px; }
+.aula h2 { color: #7ab8ff; font-size: 1.1em; border-left: 4px solid #1e88e5; padding-left: 10px; margin: 26px 0 10px; }
+.aula .label { color: #ffc857; font-size: 0.8em; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin: 16px 0 6px; }
+.aula .sub { color: #fff; font-weight: 700; margin: 14px 0 4px; }
+.aula .vocab { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid #1f3f73; }
+.aula .vocab .en { flex: 1; color: #fff; font-weight: 600; }
+.aula .vocab .pt { flex: 1; color: #b9c8e4; text-align: right; }
+.aula .destaque { background: #0f2750; border-left: 3px solid #1e88e5; padding: 10px 12px; border-radius: 10px; margin: 10px 0; color: #dfe8f7; }
+.aula .fala { margin: 6px 0; color: #dfe8f7; }
+.aula .fala strong { color: #7ab8ff; }
+.aula p { margin: 8px 0; color: #dfe8f7; }
+.aula .item { padding: 4px 0 4px 6px; color: #dfe8f7; }
+.aula .traducao { color: #b9c8e4; font-style: italic; margin: 2px 0 8px 18px; }
+.aula ul { padding-left: 20px; color: #dfe8f7; }
+.nav { display: flex; gap: 12px; margin-top: 16px; }
+.nav a { flex: 1; text-align: center; background: #1e88e5; color: #fff; text-decoration: none; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 0.9em; }
+.nav span { flex: 1; }
+.redes { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 14px; }
+.rodape .rede { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #b9c8e4; font-size: 0.8em; }
+.rede svg { width: 46px; height: 46px; padding: 12px; box-sizing: border-box; border-radius: 50%; background: #1e88e5; color: #fff; }
+
+    </style>
+  </head>
+  <body>
+<div class="coluna">
+    <div class="topo"><a href="nivel-intermediario.html">← Voltar ao nível</a><span>Intermediário (B1 e B2) · Aula 2</span></div>
+    <article class="cartao aula">
+      <h1>Present Perfect (Presente Perfeito)</h1>
+<h2>1. INTRODUÇÃO</h2>
+<div class="sub">O Present Perfect é um tempo verbal utilizado para falar sobre:</div>
+<ul><li>Experiências de vida.</li><li>Acontecimentos que ocorreram no passado e têm ligação com o presente.</li><li>Ações que começaram no passado e continuam até agora.</li><li>Ações que acabaram de acontecer.</li></ul>
+<div class="label">Exemplo:</div>
+<p>I have studied English.</p>
+<p>Eu tenho estudado inglês.</p>
+<h2>2. ESTRUTURA DO PRESENT PERFECT</h2>
+<div class="sub">A estrutura afirmativa é:</div>
+<div class="label">SUJEITO + HAVE/HAS + VERBO NO PARTICÍPIO PASSADO.</div>
+<div class="sub">Os auxiliares são:</div>
+<div class="vocab"><span class="en">I</span><span class="pt">HAVE</span></div>
+<div class="vocab"><span class="en">You</span><span class="pt">HAVE</span></div>
+<div class="vocab"><span class="en">He</span><span class="pt">HAS</span></div>
+<div class="vocab"><span class="en">She</span><span class="pt">HAS</span></div>
+<div class="vocab"><span class="en">It</span><span class="pt">HAS</span></div>
+<div class="vocab"><span class="en">We</span><span class="pt">HAVE</span></div>
+<div class="vocab"><span class="en">They</span><span class="pt">HAVE</span></div>
+<div class="label">Exemplos:</div>
+<div class="item">1. I have studied English.</div>
+<div class="traducao">Eu estudei inglês.</div>
+<div class="item">2. She has visited London.</div>
+<div class="traducao">Ela visitou Londres.</div>
+<div class="item">3. They have finished their work.</div>
+<div class="traducao">Eles terminaram o trabalho deles.</div>
+<div class="item">4. He has learned a new language.</div>
+<div class="traducao">Ele aprendeu uma nova língua.</div>
+<div class="item">5. We have watched this movie.</div>
+<div class="traducao">Nós assistimos a este filme.</div>
+<h2>3. FORMA NEGATIVA</h2>
+<div class="sub">Para construir frases negativas, utilizamos:</div>
+<div class="label">HAVE NOT ou HAS NOT.</div>
+<div class="sub">Estrutura:</div>
+<div class="label">SUJEITO + HAVE NOT / HAS NOT + VERBO NO PARTICÍPIO.</div>
+<div class="sub">Formas abreviadas:</div>
+<div class="vocab"><span class="en">HAVE NOT</span><span class="pt">HAVEN'T</span></div>
+<div class="vocab"><span class="en">HAS NOT</span><span class="pt">HASN'T</span></div>
+<div class="label">Exemplos:</div>
+<div class="item">1. I haven't finished.</div>
+<div class="traducao">Eu não terminei.</div>
+<div class="item">2. She hasn't arrived.</div>
+<div class="traducao">Ela não chegou.</div>
+<div class="item">3. They haven't studied.</div>
+<div class="traducao">Eles não estudaram.</div>
+<div class="item">4. He hasn't called me.</div>
+<div class="traducao">Ele não me ligou.</div>
+<div class="item">5. We haven't eaten.</div>
+<div class="traducao">Nós ainda não comemos.</div>
+<h2>4. FORMA INTERROGATIVA</h2>
+<p>Para fazer perguntas, colocamos HAVE ou HAS antes do sujeito.</p>
+<div class="sub">Estrutura:</div>
+<div class="label">HAVE / HAS + SUJEITO + VERBO NO PARTICÍPIO + ?</div>
+<div class="label">Exemplos:</div>
+<div class="item">1. Have you studied English?</div>
+<div class="traducao">Tu estudaste inglês?</div>
+<div class="item">2. Has she arrived?</div>
+<div class="traducao">Ela chegou?</div>
+<div class="item">3. Have they finished?</div>
+<div class="traducao">Eles terminaram?</div>
+<div class="item">4. Has he traveled abroad?</div>
+<div class="traducao">Ele viajou para o estrangeiro?</div>
+<div class="item">5. Have you eaten?</div>
+<div class="traducao">Já comeste?</div>
+<h2>5. PALAVRAS IMPORTANTES</h2>
+<div class="vocab"><span class="en">ALREADY</span><span class="pt">Já</span></div>
+<div class="vocab"><span class="en">YET</span><span class="pt">Ainda / já</span></div>
+<div class="vocab"><span class="en">NEVER</span><span class="pt">Nunca</span></div>
+<div class="vocab"><span class="en">EVER</span><span class="pt">Alguma vez</span></div>
+<div class="vocab"><span class="en">JUST</span><span class="pt">Acabou de</span></div>
+<div class="vocab"><span class="en">SINCE</span><span class="pt">Desde</span></div>
+<div class="vocab"><span class="en">FOR</span><span class="pt">Durante / há</span></div>
+<div class="vocab"><span class="en">RECENTLY</span><span class="pt">Recentemente</span></div>
+<div class="vocab"><span class="en">BEFORE</span><span class="pt">Antes</span></div>
+<div class="vocab"><span class="en">SO FAR</span><span class="pt">Até agora</span></div>
+<div class="label">Exemplos:</div>
+<p>I have already eaten.</p>
+<p>Eu já comi.</p>
+<p>She hasn't arrived yet.</p>
+<p>Ela ainda não chegou.</p>
+<p>I have never visited England.</p>
+<p>Eu nunca visitei Inglaterra.</p>
+<p>Have you ever travelled abroad?</p>
+<p>Já viajaste para o estrangeiro alguma vez?</p>
+<p>He has just arrived.</p>
+<p>Ele acabou de chegar.</p>
+<h2>6. PRESENT PERFECT VS. PAST SIMPLE</h2>
+<p>É importante não confundir estes dois tempos verbais.</p>
+<div class="label">PRESENT PERFECT:</div>
+<p>Utilizado quando não indicamos um momento passado específico ou quando existe ligação com o presente.</p>
+<div class="label">Exemplo:</div>
+<p>I have visited Portugal.</p>
+<p>Eu já visitei Portugal.</p>
+<div class="label">PAST SIMPLE:</div>
+<p>Utilizado quando falamos de uma ação terminada num momento específico do passado.</p>
+<div class="label">Exemplo:</div>
+<p>I visited Portugal last year.</p>
+<p>Eu visitei Portugal no ano passado.</p>
+<div class="sub">Outros exemplos:</div>
+<p>I have eaten.</p>
+<p>Eu já comi.</p>
+<p>I ate yesterday.</p>
+<p>Eu comi ontem.</p>
+<p>She has travelled to France.</p>
+<p>Ela já viajou para França.</p>
+<p>She travelled to France in 2024.</p>
+<p>Ela viajou para França em 2024.</p>
+<h2>7. VERBOS NO PARTICÍPIO PASSADO</h2>
+<p>Alguns verbos regulares recebem -ED.</p>
+<div class="label">WORK – WORKED – WORKED</div>
+<p>Trabalhar</p>
+<div class="label">PLAY – PLAYED – PLAYED</div>
+<p>Jogar</p>
+<div class="label">STUDY – STUDIED – STUDIED</div>
+<p>Estudar</p>
+<div class="label">VISIT – VISITED – VISITED</div>
+<p>Visitar</p>
+<p>Alguns verbos são irregulares.</p>
+<div class="label">GO – WENT – GONE</div>
+<p>Ir</p>
+<div class="label">EAT – ATE – EATEN</div>
+<p>Comer</p>
+<div class="label">SEE – SAW – SEEN</div>
+<p>Ver</p>
+<div class="label">WRITE – WROTE – WRITTEN</div>
+<p>Escrever</p>
+<div class="label">DO – DID – DONE</div>
+<p>Fazer</p>
+<div class="label">BE – WAS/WERE – BEEN</div>
+<p>Ser / estar</p>
+<div class="label">SPEAK – SPOKE – SPOKEN</div>
+<p>Falar</p>
+<div class="label">TAKE – TOOK – TAKEN</div>
+<p>Levar / pegar</p>
+<h2>8. DIÁLOGO EM INGLÊS</h2>
+<div class="fala"><strong>JOHN:</strong> Have you ever travelled abroad?</div>
+<div class="fala"><strong>PETER:</strong> Yes, I have.</div>
+<div class="fala"><strong>JOHN:</strong> Where have you travelled?</div>
+<div class="fala"><strong>PETER:</strong> I have travelled to Portugal.</div>
+<div class="fala"><strong>JOHN:</strong> Have you ever visited England?</div>
+<div class="fala"><strong>PETER:</strong> No, I haven't.</div>
+<div class="label">TRADUÇÃO:</div>
+<div class="fala"><strong>JOHN:</strong> Já viajaste para o estrangeiro alguma vez?</div>
+<div class="fala"><strong>PETER:</strong> Sim, já.</div>
+<div class="fala"><strong>JOHN:</strong> Para onde viajaste?</div>
+<div class="fala"><strong>PETER:</strong> Viajei para Portugal.</div>
+<div class="fala"><strong>JOHN:</strong> Já visitaste Inglaterra alguma vez?</div>
+<div class="fala"><strong>PETER:</strong> Não, nunca.</div>
+<h2>9. VOCABULÁRIO DA AULA</h2>
+<div class="vocab"><span class="en">TRAVEL</span><span class="pt">Viajar</span></div>
+<div class="vocab"><span class="en">STUDY</span><span class="pt">Estudar</span></div>
+<div class="vocab"><span class="en">LEARN</span><span class="pt">Aprender</span></div>
+<div class="vocab"><span class="en">VISIT</span><span class="pt">Visitar</span></div>
+<div class="vocab"><span class="en">FINISH</span><span class="pt">Terminar</span></div>
+<div class="vocab"><span class="en">ARRIVE</span><span class="pt">Chegar</span></div>
+<div class="vocab"><span class="en">EAT</span><span class="pt">Comer</span></div>
+<div class="vocab"><span class="en">DRINK</span><span class="pt">Beber</span></div>
+<div class="vocab"><span class="en">WRITE</span><span class="pt">Escrever</span></div>
+<div class="vocab"><span class="en">READ</span><span class="pt">Ler</span></div>
+<div class="vocab"><span class="en">SPEAK</span><span class="pt">Falar</span></div>
+<div class="vocab"><span class="en">WATCH</span><span class="pt">Assistir</span></div>
+<div class="vocab"><span class="en">WORK</span><span class="pt">Trabalhar</span></div>
+<div class="vocab"><span class="en">LIVE</span><span class="pt">Viver</span></div>
+<div class="vocab"><span class="en">EXPERIENCE</span><span class="pt">Experiência</span></div>
+<h2>10. EXERCÍCIOS</h2>
+<h2>EXERCÍCIO A — COMPLETA COM HAVE OU HAS.</h2>
+<div class="item">1. I _____ studied English.</div>
+<div class="item">2. She _____ visited France.</div>
+<div class="item">3. They _____ finished the project.</div>
+<div class="item">4. He _____ learned Portuguese.</div>
+<div class="item">5. We _____ arrived.</div>
+<div class="item">6. You _____ worked today.</div>
+<div class="item">7. My brother _____ eaten.</div>
+<div class="item">8. The students _____ studied.</div>
+<h2>EXERCÍCIO B — COLOCA AS FRASES NA FORMA NEGATIVA.</h2>
+<div class="item">1. I have finished my homework.</div>
+<div class="item">2. She has visited London.</div>
+<div class="item">3. They have arrived.</div>
+<div class="item">4. He has studied English.</div>
+<div class="item">5. We have eaten.</div>
+<h2>EXERCÍCIO C — TRANSFORMA EM PERGUNTAS.</h2>
+<div class="item">1. You have studied English.</div>
+<div class="item">2. She has arrived.</div>
+<div class="item">3. They have finished.</div>
+<div class="item">4. He has travelled.</div>
+<div class="item">5. We have learned English.</div>
+<h2>EXERCÍCIO D — TRADUZ PARA INGLÊS.</h2>
+<div class="item">1. Eu já estudei inglês.</div>
+<div class="item">2. Ela nunca visitou Londres.</div>
+<div class="item">3. Eles terminaram o trabalho.</div>
+<div class="item">4. Tu já viajaste?</div>
+<div class="item">5. Nós aprendemos uma nova língua.</div>
+<div class="item">6. Ele acabou de chegar.</div>
+<div class="item">7. Eu ainda não terminei.</div>
+<div class="item">8. Já comeste?</div>
+<h2>11. RESPOSTAS DOS EXERCÍCIOS</h2>
+<h2>EXERCÍCIO A:</h2>
+<div class="item">1. Have</div>
+<div class="item">2. Has</div>
+<div class="item">3. Have</div>
+<div class="item">4. Has</div>
+<div class="item">5. Have</div>
+<div class="item">6. Have</div>
+<div class="item">7. Has</div>
+<div class="item">8. Have</div>
+<h2>EXERCÍCIO B:</h2>
+<div class="item">1. I haven't finished my homework.</div>
+<div class="item">2. She hasn't visited London.</div>
+<div class="item">3. They haven't arrived.</div>
+<div class="item">4. He hasn't studied English.</div>
+<div class="item">5. We haven't eaten.</div>
+<h2>EXERCÍCIO C:</h2>
+<div class="item">1. Have you studied English?</div>
+<div class="item">2. Has she arrived?</div>
+<div class="item">3. Have they finished?</div>
+<div class="item">4. Has he travelled?</div>
+<div class="item">5. Have we learned English?</div>
+<h2>EXERCÍCIO D:</h2>
+<div class="item">1. I have already studied English.</div>
+<div class="item">2. She has never visited London.</div>
+<div class="item">3. They have finished the work.</div>
+<div class="item">4. Have you ever travelled?</div>
+<div class="item">5. We have learned a new language.</div>
+<div class="item">6. He has just arrived.</div>
+<div class="item">7. I haven't finished yet.</div>
+<div class="item">8. Have you eaten yet?</div>
+<h2>12. RESUMO DA AULA</h2>
+<div class="sub">Present Perfect:</div>
+<div class="label">AFIRMATIVA:</div>
+<p>I have studied.</p>
+<div class="label">NEGATIVA:</div>
+<p>I haven't studied.</p>
+<div class="label">INTERROGATIVA:</div>
+<p>Have I studied?</p>
+<div class="destaque">Lembra-te:</div>
+<div class="vocab"><span class="en">HAVE</span><span class="pt">I, YOU, WE, THEY.</span></div>
+<div class="vocab"><span class="en">HAS</span><span class="pt">HE, SHE, IT.</span></div>
+<p>Depois de HAVE ou HAS, utilizamos o particípio passado do verbo.</p>
+    </article>
+    <nav class="nav"><span></span><span></span></nav>
+    <div class="rodape"><a href="index.html">Início</a> · <a href="aulas.html">Todas as aulas</a></div>
+  </div>
+  </body>
+</html>
